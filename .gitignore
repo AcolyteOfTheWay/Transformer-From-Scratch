@@ -1,0 +1,9 @@
+# PyTorch files
+*.pth
+*.pkl
+
+# Python cache
+__pycache__/
+
+# Matplotlib visualization
+*.png
